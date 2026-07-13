@@ -293,7 +293,7 @@ export default function App() {
               <GraduationCap className="w-5.5 h-5.5 text-white" />
             </div>
             <div>
-              <span className="font-bold text-base text-slate-900 tracking-tight">Axiom Math</span>
+              <span className="font-bold text-base text-slate-900 tracking-tight">Numoria</span>
               <span className="text-[10px] bg-indigo-100 text-indigo-700 font-bold px-2 py-0.5 rounded-full ml-2">
                 Beta
               </span>
@@ -418,7 +418,7 @@ export default function App() {
 
       {/* FOOTER */}
       <footer className="bg-white border-t border-slate-200 py-6 text-center text-xs text-slate-400">
-        <p>© 2026 Axiom Math. Crafted for Teenagers Mastering Advanced High School Mathematics.</p>
+        <p>© 2026 Numoria. Crafted for Teenagers Mastering Advanced High School Mathematics.</p>
       </footer>
 
     </div>

@@ -1,5 +1,5 @@
 {
-  "name": "Gamified Additional Mathematics",
+  "name": "Numoria",
   "description": "A Duolingo-style gamified learning app for high school Additional Mathematics, featuring interactive lessons, gamified feedback, rewards, streak tracking, and parent/teacher monitoring.",
   "requestFramePermissions": [],
   "majorCapabilities": [

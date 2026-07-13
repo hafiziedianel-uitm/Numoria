@@ -448,7 +448,7 @@ export const SHOP_ITEMS: ShopItem[] = [
   {
     id: 'shop-avatar-owl',
     title: 'Golden Owl Avatar',
-    description: 'Equip a special shiny gold Axiom Avatar in your profile!',
+    description: 'Equip a special shiny gold Numoria Avatar in your profile!',
     cost: 200,
     iconName: 'UserCheck',
     type: 'custom_avatar'

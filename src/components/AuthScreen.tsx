@@ -53,7 +53,7 @@ export default function AuthScreen({ onLogin }: AuthScreenProps) {
         </motion.div>
         
         <h2 className="mt-6 text-4xl font-extrabold tracking-tight text-slate-900">
-          Axiom Math
+          Numoria
         </h2>
         <p className="mt-2 text-sm text-slate-500 max-w-xs mx-auto">
           Interactive, gamified Additional Mathematics for high school students.

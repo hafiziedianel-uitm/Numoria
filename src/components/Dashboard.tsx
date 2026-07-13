@@ -90,7 +90,7 @@ export default function Dashboard({ student, onLogout, onStartLesson, onLinkPare
             <h1 className="text-xl font-bold text-slate-900 flex items-center gap-2">
               <span>Hey, {student.name}!</span>
               {student.badges.includes('gold-owl-avatar') && (
-                <Sparkles className="w-4 h-4 text-amber-500 animate-pulse" title="Golden Axiom Holder" />
+                <Sparkles className="w-4 h-4 text-amber-500 animate-pulse" title="Golden Numoria Badge" />
               )}
             </h1>
             <p className="text-xs text-slate-500 font-medium">
@@ -170,7 +170,7 @@ export default function Dashboard({ student, onLogout, onStartLesson, onLinkPare
               Parent &amp; Teacher Access Link
             </h3>
             <p className="text-xs text-slate-500 leading-relaxed">
-              Link your Axiom study account to your parent or high-school mathematics teacher so they can view your accuracy logs and set your daily XP goal!
+              Link your Numoria study account to your parent or high-school mathematics teacher so they can view your accuracy logs and set your daily XP goal!
             </p>
             {student.linkedParentCode ? (
               <div className="bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs px-4 py-3 rounded-2xl font-semibold">
@@ -312,7 +312,7 @@ export default function Dashboard({ student, onLogout, onStartLesson, onLinkPare
               </div>
               <div className="space-y-1.5">
                 <h4 className="text-xs font-bold text-indigo-600 uppercase tracking-widest">
-                  Axiom the Mascot
+                  Numo the Mascot
                 </h4>
                 <p className="text-xs text-slate-600 font-medium leading-relaxed">
                   "Additional Mathematics is like a game of chess! Learn the formulas as your rules, and every derivative calculation becomes an exciting move."
