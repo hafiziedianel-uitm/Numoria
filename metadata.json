@@ -1,0 +1,8 @@
+{
+  "name": "Gamified Additional Mathematics",
+  "description": "A Duolingo-style gamified learning app for high school Additional Mathematics, featuring interactive lessons, gamified feedback, rewards, streak tracking, and parent/teacher monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
