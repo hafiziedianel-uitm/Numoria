@@ -447,7 +447,7 @@ async function startServer() {
   }
 
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`[Axiom Math Server] Running on http://localhost:${PORT}`);
+    console.log(`[Numoria Server] Running on http://localhost:${PORT}`);
   });
 }
 
